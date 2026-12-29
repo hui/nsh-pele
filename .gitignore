@@ -1,4 +1,3 @@
 .nsh/
 node_modules/
 target/
-crates/*/Cargo.lock

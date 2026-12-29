@@ -1,0 +1,31 @@
+# The version of nsh-pele that first offered each declaration and member of
+# nsh-api/types/, by the names `nsh compat` reports them. Written by
+# `nsh compat record`: do not edit.
+nsh-pele/native.d.ts: Drawing 0.2.0
+nsh-pele/native.d.ts: Drawing.[Symbol.dispose 0.2.0
+nsh-pele/native.d.ts: Drawing.constructor 0.2.0
+nsh-pele/native.d.ts: Drawing.dispose 0.2.0
+nsh-pele/native.d.ts: Drawing.get failure 0.2.0
+nsh-pele/native.d.ts: Drawing.get summary 0.2.0
+nsh-pele/native.d.ts: Drawing.links 0.2.0
+nsh-pele/native.d.ts: Drawing.paint 0.2.0
+nsh-pele/native.d.ts: Drawing.static detectType 0.2.0
+nsh-pele/native.d.ts: Drawing.static forgetTextWidths 0.2.0
+nsh-pele/native.d.ts: Drawing.static supports 0.2.0
+nsh-pele/native.d.ts: Failure 0.2.0
+nsh-pele/native.d.ts: Failure.code 0.2.0
+nsh-pele/native.d.ts: Failure.column 0.2.0
+nsh-pele/native.d.ts: Failure.kind 0.2.0
+nsh-pele/native.d.ts: Failure.line 0.2.0
+nsh-pele/native.d.ts: Failure.mermaidType 0.2.0
+nsh-pele/native.d.ts: Failure.message 0.2.0
+nsh-pele/native.d.ts: Failure.snippet 0.2.0
+nsh-pele/native.d.ts: LinkRegion 0.2.0
+nsh-pele/native.d.ts: LinkRegion.height 0.2.0
+nsh-pele/native.d.ts: LinkRegion.href 0.2.0
+nsh-pele/native.d.ts: LinkRegion.width 0.2.0
+nsh-pele/native.d.ts: LinkRegion.x 0.2.0
+nsh-pele/native.d.ts: LinkRegion.y 0.2.0
+nsh-pele/native.d.ts: Painting 0.2.0
+nsh-pele/native.d.ts: Painting.numbers 0.2.0
+nsh-pele/native.d.ts: Painting.strings 0.2.0

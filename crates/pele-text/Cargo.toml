@@ -1,10 +1,11 @@
 [package]
-name = "pele-text"
+name = "nsh-pele-text"
 version = "1.13.0"
 edition = "2024"
 license = "MIT"
-description = "Macros that write templates as direct appends to a string, for the pele crate."
-publish = false
+description = "Internal macros of nsh-pele-core: templates written as direct appends to a string."
+repository = "https://github.com/hui/nsh-pele"
+publish = ["crates-io"]
 
 [lib]
 proc-macro = true

@@ -2,8 +2,8 @@
 
 #![cfg(every_diagram)]
 
-use pele::value::parse_json;
-use pele::{RenderOptions, render};
+use nsh_pele_core::value::parse_json;
+use nsh_pele_core::{RenderOptions, render};
 
 #[test]
 fn renders_what_the_original_renders() {

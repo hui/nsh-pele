@@ -1,4 +1,4 @@
-//! A Rust port of [Pele](https://github.com/obsidianmd/pele), a fast Mermaid renderer.
+#![doc = include_str!("../README.md")]
 
 #[macro_use]
 extern crate pele_text;

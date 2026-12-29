@@ -732,8 +732,21 @@ name = "nsh-pele"
 version = "0.2.0"
 dependencies = [
  "nsh-core",
- "pele",
+ "nsh-pele-core",
 ]
+
+[[package]]
+name = "nsh-pele-core"
+version = "1.13.0"
+dependencies = [
+ "nsh-pele-text",
+ "regex-lite",
+ "url",
+]
+
+[[package]]
+name = "nsh-pele-text"
+version = "1.13.0"
 
 [[package]]
 name = "num-traits"
@@ -758,19 +771,6 @@ checksum = "7f59006ce1e204c30956638535b74d317bca99477b9356dfaec54c37f6f600ab"
 dependencies = [
  "num-traits",
 ]
-
-[[package]]
-name = "pele"
-version = "1.13.0"
-dependencies = [
- "pele-text",
- "regex-lite",
- "url",
-]
-
-[[package]]
-name = "pele-text"
-version = "1.13.0"
 
 [[package]]
 name = "percent-encoding"

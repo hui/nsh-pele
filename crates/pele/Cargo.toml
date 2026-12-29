@@ -1,10 +1,13 @@
 [package]
-name = "pele"
+name = "nsh-pele-core"
 version = "1.13.0"
 edition = "2024"
 license = "MIT"
-description = "A Rust port of Pele, a fast Mermaid renderer."
-publish = false
+description = "Render Mermaid diagrams to SVG in Rust with the Pele layout engine."
+keywords = ["mermaid", "diagram", "svg", "flowchart"]
+categories = ["rendering", "visualization"]
+repository = "https://github.com/hui/nsh-pele"
+publish = ["crates-io"]
 
 # The diagram types to build. Naming none builds all of them (build.rs).
 [features]
@@ -43,6 +46,6 @@ wardley = []
 xychart = []
 
 [dependencies]
-pele-text = { path = "../pele-text" }
+pele-text = { package = "nsh-pele-text", path = "../pele-text", version = "=1.13.0" }
 regex-lite = "0.1"
 url = "2"

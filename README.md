@@ -9,16 +9,17 @@ Pele parses Mermaid text and lays it out. nsh-pele measures the labels with the 
 ## Install
 
 ```sh
-nsh add --path ../nsh-pele          # a checkout
-nsh add <git url of this repository>
+nsh add nsh-pele
 ```
+
+Commit `nsh.json` and `nsh.lock`, so that everyone builds with the same version. To use a checkout, run `nsh add --path ../nsh-pele` instead.
 
 The package has Rust in it, so building an app that uses it needs the [Rust toolchain](https://rustup.rs) on development machines and in CI. The web target also needs `rustup target add wasm32-unknown-unknown`, `clang` and `llvm-ar`.
 
 An app has every diagram type unless it names the ones it uses, which makes it smaller:
 
 ```sh
-nsh add <git url of this repository> --features flowchart,sequence
+nsh add nsh-pele --features flowchart,sequence
 ```
 
 | Diagram types | Web download of the example app, with brotli |
@@ -30,7 +31,7 @@ nsh add <git url of this repository> --features flowchart,sequence
 nsh itself is 1.4 MB of each. nsh builds the web version for size. To have diagrams laid out about 1.5 times faster in the browser for 0.5 MB more, put this in `.cargo/config.toml` beside the app's `nsh.json`. The example app has it; the sizes above are without it.
 
 ```toml
-[profile.web.package.pele]
+[profile.web.package.nsh-pele-core]
 opt-level = 3
 
 [profile.web.package.nsh-pele]
@@ -132,14 +133,14 @@ A diagram has `type`, `width`, `height`, `title`, `links`, `draw(cx, theme?, sca
 
 ## How it works
 
-`crates/pele` is pele in Rust: a crate of its own that knows nothing of nsh and turns Mermaid text into the same SVG string pele writes. `src/` is the nshm around it.
+`crates/pele` is pele in Rust, published as [`nsh-pele-core`](https://crates.io/crates/nsh-pele-core): a crate of its own that knows nothing of nsh and turns Mermaid text into the same SVG string pele writes. `src/` is the nshm around it.
 
 1. `src/lib.rs` runs the crate with a text measurer backed by a canvas's `measureText`, so nodes are sized for the fonts the platform draws.
 2. `src/svg.rs` reads the SVG back, one element at a time. Pele writes a narrow vocabulary: groups, paths, rectangles, circles, ellipses, polygons, text and links, with colors as `var(--pele-*)` references.
 3. `src/paint.rs` resolves those references against the theme and turns the elements into one list of canvas operations, which sets a property of the canvas only where it changes. A theme change repeats only this step.
 4. `src/paint.ts` replays the list on the canvas.
 
-`crates/pele-text` has the macros the port writes its output with: `text!` and `put!` take what `format!` and `write!` take, and append each part directly.
+`crates/pele-text`, published as `nsh-pele-text`, has the macros the port writes its output with: `text!` and `put!` take what `format!` and `write!` take, and append each part directly.
 
 ### The port and the original
 
@@ -188,4 +189,4 @@ cargo test
 
 ## License
 
-MIT. Pele is MIT licensed, copyright kepano; see `crates/pele/LICENSE`.
+`nsh-pele` uses the MIT license. The `nsh-pele-core` package includes the MIT notice for Pele, copyright kepano, and the ISC notice for the Lucide icon.
