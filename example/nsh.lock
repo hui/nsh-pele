@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "packages": [
+    {
+      "name": "nsh-pele",
+      "version": "0.2.0",
+      "path": "..",
+      "module": "nsh-pele/native",
+      "exports": {
+        "nsh-pele": "src/index.tsx"
+      }
+    }
+  ]
+}

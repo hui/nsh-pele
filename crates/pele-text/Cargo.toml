@@ -1,0 +1,10 @@
+[package]
+name = "pele-text"
+version = "1.13.0"
+edition = "2024"
+license = "MIT"
+description = "Macros that write templates as direct appends to a string, for the pele crate."
+publish = false
+
+[lib]
+proc-macro = true

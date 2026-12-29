@@ -1,0 +1,3 @@
+{
+  "exports": { "nsh-pele": "src/index.tsx" }
+}

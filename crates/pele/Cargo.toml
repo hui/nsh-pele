@@ -1,0 +1,48 @@
+[package]
+name = "pele"
+version = "1.13.0"
+edition = "2024"
+license = "MIT"
+description = "A Rust port of Pele, a fast Mermaid renderer."
+publish = false
+
+# The diagram types to build. Naming none builds all of them (build.rs).
+[features]
+agentflow = ["flowchart"]
+architecture = []
+block = []
+c4 = []
+class = []
+cynefin = []
+er = []
+eventmodeling = []
+flowchart = []
+gantt = []
+git = []
+info = []
+ishikawa = []
+journey = []
+kanban = []
+mindmap = []
+packet = []
+pie = []
+quadrant = []
+radar = []
+railroad = []
+requirement = []
+sankey = []
+sequence = []
+state = []
+swimlane = ["flowchart"]
+timeline = []
+treemap = []
+treeview = []
+usecase = []
+venn = []
+wardley = []
+xychart = []
+
+[dependencies]
+pele-text = { path = "../pele-text" }
+regex-lite = "0.1"
+url = "2"

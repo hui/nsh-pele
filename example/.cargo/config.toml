@@ -1,0 +1,6 @@
+# Builds the diagram code of the web app for speed: nsh builds the rest for size.
+[profile.web.package.pele]
+opt-level = 3
+
+[profile.web.package.nsh-pele]
+opt-level = 3
